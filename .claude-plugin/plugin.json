@@ -1,0 +1,6 @@
+{
+  "name": "toi-style",
+  "version": "1.0.0",
+  "description": "Vídeos com personagens 2D em cenários 3D, feitos por código com Blender, Node e Python.",
+  "author": { "name": "GuiaLab" }
+}

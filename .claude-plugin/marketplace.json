@@ -1,0 +1,14 @@
+{
+  "name": "toi-style",
+  "description": "Skill para criar vídeos com personagens 2D em cenários 3D.",
+  "owner": {
+    "name": "GuiaLab"
+  },
+  "plugins": [
+    {
+      "name": "toi-style",
+      "source": "./",
+      "description": "Vídeos com personagens 2D em cenários 3D, feitos por código com Blender, Node e Python."
+    }
+  ]
+}

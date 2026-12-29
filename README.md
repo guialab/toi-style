@@ -30,3 +30,7 @@ Testado no Windows 11 com Blender 5.2 e placa NVIDIA. Em Mac, Linux ou outra pla
 ## Sons
 
 As gravações são CC0, de uso livre. Autores em `skills/toi-style/kit/biblioteca/som/LICENCAS.md`.
+
+## Licença
+
+MIT: pode usar, modificar e distribuir, inclusive em trabalhos comerciais, mantendo o aviso de autoria do arquivo `LICENSE`. As gravações de som seguem a licença CC0.

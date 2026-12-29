@@ -27,3 +27,7 @@ O resultado do curta de exemplo está em `assets/gaivota.mp4`.
 ## Sons
 
 As gravações são CC0, de uso livre. Autores em `kit/biblioteca/som/LICENCAS.md`.
+
+## Licença
+
+MIT: pode usar, modificar e distribuir, inclusive em trabalhos comerciais, mantendo o aviso de autoria do arquivo `LICENSE`. As gravações de som seguem a licença CC0.
